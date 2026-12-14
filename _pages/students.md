@@ -11,10 +11,11 @@ nav_order: 3
 
 - **[Nicolas Sereyjol-Garros](https://scholar.google.com/citations?user=9Mr--hUAAAAJ&hl=fr)**, at valeo.ai and ENPC, with [Gilles Puy](https://sites.google.com/site/puygilles/), [Nermin Samet](https://nerminsamet.github.io/), [Renaud Marlet](https://imagine.enpc.fr/~marletr/) and **[Vincent Lepetit](https://vincentlepetit.github.io/)**
 - **[Fatima Balde](https://fr.linkedin.com/in/fatima-balde-146312220)**, _3D scene-level modeling from a single image_, in ASTRA team (joint valeo.ai / Inria), with **[Raoul de Charette](https://rdecharette.github.io/)**
-- **[Tetiana Martyniuk](https://t-martyniuk.github.io/)**, _Conditional generation for urban scenes_, in ASTRA team (joint valeo.ai / Inria), with [Gilles Puy](https://sites.google.com/site/puygilles/), [Renaud Marlet](https://imagine.enpc.fr/~marletr/) and **[Raoul de Charette](https://rdecharette.github.io/)**
+
 
 ## Alumni
 
+- **[Tetiana Martyniuk](https://t-martyniuk.github.io/)**, _Conditional generation for urban scenes_, in ASTRA team (joint valeo.ai / Inria), with [Gilles Puy](https://sites.google.com/site/puygilles/), [Renaud Marlet](https://imagine.enpc.fr/~marletr/) and **[Raoul de Charette](https://rdecharette.github.io/)**
 - **[Loick Chambon](https://loickch.github.io/)**, _Scene perception for autonomous driving_, at valeo.ai and Sorbonne University, with [Eloi Zablocki](https://eloiz.github.io/) and **[Matthieu Cord](https://cord.isir.upmc.fr/)**
 - **[Corentin Sautier](https://fr.linkedin.com/in/corentin-sautier-74415917b)**, _Self-supervised learning for 3D point clouds with multi-modal data_, at valeo.ai and ENPC, with [Gilles Puy](https://sites.google.com/site/puygilles/), [Renaud Marlet](https://imagine.enpc.fr/~marletr/) and **[Vincent Lepetit](https://vincentlepetit.github.io/)**
 - **[Björn Michele](https://www.bjoernmichele.com/)**, _Domain adaptation for 3D data_, at valeo.ai and IRISA, with [Gilles Puy](https://sites.google.com/site/puygilles/), [Renaud Marlet](https://imagine.enpc.fr/~marletr/) and **[Nicolas Courty](https://ncourty.github.io/)**
